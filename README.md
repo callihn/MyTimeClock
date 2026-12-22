@@ -6,7 +6,11 @@ A no-nonsense time clock app for hourly workers. Track hours, calculate pay, and
 
 ## 📦 Downloads
 
-[![Get the App](https://img.shields.io/github/v/release/callihn/MyTimeClock?style=for-the-badge&label=%F0%9F%9A%80%20Get%20the%20Latest%20Version&color=2ea44f)](https://github.com/callihn/MyTimeClock/releases/latest)
+**Current version: 2.2.1**
+
+⬇️ **[Download MyTimeClock from MattsFreedomApps.com](https://mattsfreedomapps.com/download/MyTimeClock)**
+
+App page: [MattsFreedomApps.com/MyTimeClock](https://mattsfreedomapps.com/MyTimeClock) · [Privacy Policy](https://mattsfreedomapps.com/apps/mytimeclock/privacy) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com)
 
 ---
 

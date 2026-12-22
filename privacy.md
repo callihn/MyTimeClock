@@ -1,6 +1,8 @@
 # Privacy Policy
 
-Last updated: June 2, 2026
+Last updated: December 22, 2026
+
+Current version of this policy: https://mattsfreedomapps.com/apps/mytimeclock/privacy
 
 MyTimeClock does not collect, store, or transmit any personal data.
 
@@ -24,4 +26,4 @@ No personal identifiers or app data are included in these requests.
 
 ## Contact
 
-For questions about this privacy policy, please open an issue on the project repository.
+For questions about this privacy policy, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com), or on Telegram: **@LittleRockNative**.
