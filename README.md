@@ -70,3 +70,7 @@ App page: [MattsFreedomApps.com/MyTimeClock](https://mattsfreedomapps.com/MyTime
 * ** No background tracking scripts, no cloud syncing, and no user tracking accounts required.
 ** Storage Integrity:
 * ** Uses Android's Storage Access Framework (SAF) so backup databases are stored exactly where you choose on local storage or removable SD cards.
+
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved.
