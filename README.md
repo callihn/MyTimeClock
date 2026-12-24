@@ -1,6 +1,6 @@
-<p align="center"><a href="https://mattsfreedomapps.com/MyTimeClock"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download MyTimeClock free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/MyTimeClock"><img src="https://mattsfreedomapps.com/assets/download-button-v5.png" alt="Download MyTimeClock free at MattsFreedomApps.com" width="320"></a></p>
 
-# <img width="24" height="24" alt="icon" src="https://github.com/user-attachments/assets/444d742d-a976-40d1-a3a4-7423c26c160a" /> MyTimeClock
+# <img width="24" height="24" alt="icon" src="https://mattsfreedomapps.com/assets/mytimeclock-icon.png" /> MyTimeClock
 
 A no-nonsense time clock app for hourly workers. Track hours, calculate pay, and print reports — all offline.
 
