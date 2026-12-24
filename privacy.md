@@ -26,4 +26,4 @@ No personal identifiers or app data are included in these requests.
 
 ## Contact
 
-For questions about this privacy policy, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com), or on Telegram: **@LittleRockNative**.
+For questions about this privacy policy, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com?subject=MyTimeClock%20privacy%20policy%20question) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com?subject=MyTimeClock%20support).
