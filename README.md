@@ -1,4 +1,4 @@
-<p align="center"><a href="https://mattsfreedomapps.com/MyTimeClock"><img src="https://mattsfreedomapps.com/assets/download-button-v5.png" alt="Download MyTimeClock free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/MyTimeClock"><img src="https://mattsfreedomapps.com/assets/download-button-v11.png" alt="Download MyTimeClock free at MattsFreedomApps.com" width="320"></a></p>
 
 # <img width="24" height="24" alt="icon" src="https://mattsfreedomapps.com/assets/mytimeclock-icon.png" /> MyTimeClock
 
